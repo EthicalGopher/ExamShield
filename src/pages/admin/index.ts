@@ -1,0 +1,9 @@
+export { default as Dashboard } from "./Dashboard";
+export { default as Examinations } from "./Examinations";
+export { default as TeacherManagement } from "./TeacherManagement";
+export { default as ExaminationCenters } from "./ExaminationCenters";
+export { default as DistributionControl } from "./DistributionControl";
+export { default as LeakInvestigation } from "./LeakInvestigation";
+export { default as AuditIntelligence } from "./AuditIntelligence";
+export { default as ComingSoon } from "./ComingSoon";
+export { default as Login } from "./Login";
